@@ -1,1 +1,1 @@
-My Fedora Linux post isntall script.
+Fedora Linux post isntall script.
