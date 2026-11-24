@@ -22,6 +22,8 @@ konsave -a app-configs
 
 echo -e "\nCriando links pra home...\n"
 ln -s $HOME/.config $HOME/Configs
+ln -s $HOME/.local $HOME/Local
+ln -s $HOME/.var $HOME/Var
 printf "data\nsessions\n" > $HOME/.hidden
 
 echo -e "\nDefinindo Fish como padrão...\n" 

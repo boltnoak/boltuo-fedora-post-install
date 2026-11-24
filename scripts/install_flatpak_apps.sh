@@ -6,5 +6,5 @@ echo -e "\n${LABEL} | Instalando...\n"
 flatpak install -y flathub \
     org.kde.haruna \
     org.prismlauncher.PrismLauncher \
-    org.audacityteam.Audacity \
+    com.vscodium.codium \
     io.github.linx_systems.ClamUI
