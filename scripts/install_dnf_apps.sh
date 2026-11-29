@@ -18,6 +18,6 @@ sudo dnf install -y \
     pipx \
     koko \
     steam \
-    fastfetch \
+    fastfetch
 
 sudo dnf group install -y multimedia --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin

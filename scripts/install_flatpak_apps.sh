@@ -12,5 +12,4 @@ flatpak install -y flathub \
     org.blender.Blender \
     org.prismlauncher.PrismLauncher \
     app.fluxer.Fluxer \
-    com.vscodium.codium \
-    io.github.linx_systems.ClamUI
+    com.vscodium.codium

@@ -32,4 +32,10 @@ sudo dnf remove -y kpat \
     gnome-abrt \
     kde-connect \
     kjournald \
-    im-chooser
+    im-chooser \
+    neochat \
+    krfb \
+    krdc \
+    firefox \
+    mediawriter \
+    'libreoffice*'

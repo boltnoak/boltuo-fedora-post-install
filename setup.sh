@@ -21,7 +21,7 @@ konsave -i "$DIR/saved-configs.knsv"
 konsave -a saved-configs
 
 echo -e "\nCriando links pra home...\n"
-mkdir -r $HOME/Sistema
+mkdir -p $HOME/Sistema
 ln -s $HOME/.config $HOME/Sistema/Configs
 ln -s $HOME/.local $HOME/Sistema/Local
 ln -s $HOME/.var $HOME/Sistema/Var
