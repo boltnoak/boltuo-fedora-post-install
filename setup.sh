@@ -25,9 +25,10 @@ mkdir -p $HOME/Sistema
 ln -s $HOME/.config $HOME/Sistema/Configs
 ln -s $HOME/.local $HOME/Sistema/Local
 ln -s $HOME/.var $HOME/Sistema/Var
+ln -s $HOME/.fonts $HOME/Sistema/Fonts
 
 echo -e "\nDefinindo Fish como padrão...\n" 
 chsh -s "$(command -v fish)"
 fish -c "set -U fish_greeting"
 
-echo -e "\nPost Install Finalizado!"
+echo -e "\nPost Install Finalizado! Renicie para aplicar as alterações."
