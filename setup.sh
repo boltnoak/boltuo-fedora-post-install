@@ -17,14 +17,14 @@ bash "$DIR/scripts/install_boltnotes.sh"
 echo -e "\nImportando configurações...\n"
 pipx install konsave
 export PATH="$HOME/.local/bin:$PATH"
-konsave -i "$DIR/configs/saved-configs.knsv"
+konsave -i "$DIR/saved-configs.knsv"
 konsave -a saved-configs
 
 echo -e "\nCriando links pra home...\n"
-ln -s $HOME/.config $HOME/Configs
-ln -s $HOME/.local $HOME/Local
-ln -s $HOME/.var $HOME/Var
-printf "data\nsessions\n" > $HOME/.hidden
+mkdir -r $HOME/Sistema
+ln -s $HOME/.config $HOME/Sistema/Configs
+ln -s $HOME/.local $HOME/Sistema/Local
+ln -s $HOME/.var $HOME/Sistema/Var
 
 echo -e "\nDefinindo Fish como padrão...\n" 
 chsh -s "$(command -v fish)"
