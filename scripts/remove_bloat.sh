@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-
 LABEL="Removendo apps desnecessários..."
 
 echo -e "\n${LABEL}\n"
@@ -31,4 +30,6 @@ sudo dnf remove -y kpat \
     kdebugsettings \
     skanpage \
     gnome-abrt \
-    kde-connect
+    kde-connect \
+    kjournald \
+    im-chooser

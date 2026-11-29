@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-
 LABEL="Instalando Apps (DNF)"
 FEDORA_VER=$(rpm -E %fedora)
 
@@ -11,15 +10,14 @@ sudo dnf install -y \
 echo -e "\n${LABEL} | Instalando...\n"
 sudo dnf check-update
 sudo dnf install -y \
+    fish \
     flatpak \
     util-linux-user \
-    fish \
     filelight \
     pip \
     pipx \
     koko \
     steam \
-    blender \
     fastfetch \
 
 sudo dnf group install -y multimedia --setopt="install_weak_deps=False" --exclude=PackageKit-gstreamer-plugin
