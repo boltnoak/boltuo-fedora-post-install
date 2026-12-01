@@ -20,12 +20,21 @@ export PATH="$HOME/.local/bin:$PATH"
 konsave -i "$DIR/saved-configs.knsv"
 konsave -a saved-configs
 
-echo -e "\nCriando links pra home...\n"
+echo -e "\nOrganizando home...\n"
+ProjectDir="$(xdg-user-dir "PROJECTS")"
+SystemDir="$HOME/Sistema"
+
 mkdir -p $HOME/Sistema
-ln -s $HOME/.config $HOME/Sistema/Configs
-ln -s $HOME/.local $HOME/Sistema/Local
-ln -s $HOME/.var $HOME/Sistema/Var
-ln -s $HOME/.fonts $HOME/Sistema/Fonts
+ln -sfn $HOME/.config $SystemDir/Configs
+ln -sfn $HOME/.fonts $SystemDir/Fonts
+ln -sfn $HOME/.local $SystemDir/Local
+ln -sfn $HOME/.var $SystemDir/Var
+printf '[Desktop Entry]\nIcon=folder-activities\n' > "$SystemDir/.directory"
+printf '[Desktop Entry]\nIcon=folder-development\n' > "$ProjectDir/.directory"
+for name in PUBLICSHARE TEMPLATES; do
+    dir="$(xdg-user-dir "$name")"
+    [ -n "$dir" ] && [ "$dir" != "$HOME" ] && rmdir "$dir" 2>/dev/null || true
+done
 
 echo -e "\nDefinindo Fish como padrão...\n" 
 chsh -s "$(command -v fish)"
